@@ -1,4 +1,4 @@
-# While the Sakura Blooms
+# 🌸 While the Sakura Blooms
 
 2D visual novel · Unity / C# · Capstone Project 2023–2024
 
@@ -9,30 +9,30 @@ all you desire? Or will it be too late?
 
 **Status:** Playable, with known bugs. Not updated since 2024.
 
-## Roles
+## 👥 Roles
 This was a team capstone project. Julia was the sole programmer and wrote all of
 the game's code. The story, artwork, and presentations were created by
 Violet, Zaid, Dani, Lucy, and Ivy.
 
-## Features
+## ✨ Features
 - Visual novel dialogue system
 - Day and night cycle
 - Different end states for the narrative
 - Saving game progress
 
-## A challenge we solved: testing the story without replaying it
+## 🧩 A challenge we solved: testing the story without replaying it
 Testing a branching story from the beginning every time was slow. We added a
 scene variable in the code so we could jump to any point in the story by
 editing the variable and launching the game from there. It was a practical
 fix rather than an ideal one. With more time, we would build an in-game debug
 menu for jumping between scenes.
 
-## How we used AI
+## 🤖 How we used AI
 Our course did not allow AI to write the game's code, and all code was
 written by Julia without AI. GPT was used only for smaller supporting tasks,
 such as brainstorming the initial story concept.
 
-## Credits
+## 🎨 Credits
 
 **Art references**
 - Hospital Bed Scene: Studio Lab, https://sketchfab.com/3d-models/hospital-room-fd58a2f8e93447c18e52a5cb1c1e77dd
